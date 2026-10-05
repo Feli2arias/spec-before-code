@@ -44,12 +44,17 @@ Confirmed?
 
 ## Install
 
+**Personal install** (available in every project):
+
 ```bash
 mkdir -p ~/.claude/skills/spec-before-code
-curl -o ~/.claude/skills/spec-before-code/SKILL.md \
+curl -fsSL -o ~/.claude/skills/spec-before-code/SKILL.md \
   https://raw.githubusercontent.com/Feli2arias/spec-before-code/main/SKILL.md
-/spec-before-code
 ```
+
+**Project install** (shared with your team via the repo): run the same commands from the project root, replacing `~/.claude/skills` with `.claude/skills`.
+
+Start a new Claude Code session so the skill is picked up. Claude loads it automatically when the task matches its description, or you can invoke it manually with `/spec-before-code`.
 
 ---
 
